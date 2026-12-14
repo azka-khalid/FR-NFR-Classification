@@ -1,0 +1,82 @@
+Model,Strategy,Seed,Fold,Requirement Text,Actual,Predicted,Error,Error_Type
+MiniLM,Duplicate-aware,123,1,System shall provide clear information on sponsorship levels for user understanding.,NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,2026,3,"User shall be able to process data, with reloading if necessary, and accurately handle attributes for recommendations.",NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,123,3,"The system shall support file sharing - Photos, videos, documents, etc.",FR,NFR,True,FR → NFR
+MiniLM,Duplicate-aware,123,1,Broker user shall have updated error codes reflecting logic and providing sufficient information for fixing submissions for efficient troubleshooting.,NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,2026,5,"System shall automatically inform the main branch of detected errors, including fault type and problem.",NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,123,5,System shall be able to handle and support the total number of students enrolled in CSUN.,NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,2026,2,"The healthcare portal shall be accessible and optimized for mobile devices, ensuring a seamless user experience across different screen sizes and orientations.",FR,NFR,True,FR → NFR
+MiniLM,Duplicate-aware,42,2,The MultiMahjongClient will have sound effects associated with the game actions.,NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,123,4,System shall be able to provide general recommendations based on recent trends.,NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,2026,2,"The system shall allow users to provide written feedback, rate the app, and share their thoughts after installation.",NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,123,2,The system shall collect and store user data in accordance with privacy regulations and user consent.,NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,42,4,The system shall handle complex projects and large files without lag or slowdown.,FR,NFR,True,FR → NFR
+MiniLM,Duplicate-aware,2026,3,System shall ensure that each doctor is mapped to one and only one specialty.,NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,42,2,System shall authenticate logins and signups for users with accounts.,NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,2026,5,System shall facilitate linking datasets with associated project DMPs to demonstrate compliance with data management requirements.,FR,NFR,True,FR → NFR
+MiniLM,Duplicate-aware,42,5,The system shall respond to highest priority user input or external interrupt and resume previous state upon completion.,NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,123,2,Client shall reset forgotten password.,FR,NFR,True,FR → NFR
+MiniLM,Duplicate-aware,2026,1,"System shall ensure that each patient consultation request generates one prescription, mapped to one and only one consultation request.",NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,123,3,System shall offer an intuitive admin view for tracking registration status.,NFR,FR,True,NFR → FR
+MiniLM,Duplicate-aware,123,5,System shall automatically log out inactive users.,NFR,FR,True,NFR → FR
+MiniLM,Ordinary,123,1,The system shall provide clear instructions and error messages to guide users.,NFR,FR,True,NFR → FR
+MiniLM,Ordinary,123,4,"The system shall be designed to be user-friendly, particularly for novice users.",FR,NFR,True,FR → NFR
+MiniLM,Ordinary,42,3,User shall view information with responses appearing on the screen within 5 seconds.,NFR,FR,True,NFR → FR
+MiniLM,Ordinary,123,4,"System shall allow shop owners to advertise their products, with no liability for the site regarding advertisements.",FR,NFR,True,FR → NFR
+MiniLM,Ordinary,123,4,System shall enable trainers to edit their training nodes independently.,NFR,FR,True,NFR → FR
+MiniLM,Ordinary,2026,5,Dr Susan Poslusny and Karen Sysol are the only people who shall have access to the final class section scheduling for the system that interfaces with CampusConnect.,NFR,FR,True,NFR → FR
+MiniLM,Ordinary,2026,5,System shall ensure privacy while displaying attendee information to trainers.,NFR,FR,True,NFR → FR
+MiniLM,Ordinary,42,1,"System shall provide a customizable ""my schedule"" feature.",NFR,FR,True,NFR → FR
+MiniLM,Ordinary,123,4,The system shall provide a help link that downloads a user manual and projects it onto the screen when users encounter difficulty using the program.,FR,NFR,True,FR → NFR
+MiniLM,Ordinary,123,5,The user shall be able to configure and operate a TCP/IP server.,NFR,FR,True,NFR → FR
+MiniLM,Ordinary,2026,2,New videos shall be uploaded daily.,NFR,FR,True,NFR → FR
+MiniLM,Ordinary,42,4,A waiter that attempts to log into a second tablet while already logged into another tablet shall be rejected and notified through both tablets.,NFR,FR,True,NFR → FR
+MiniLM,Ordinary,123,5,User shall/will receive clear error messages and guidance in case of input errors.,NFR,FR,True,NFR → FR
+MiniLM,Ordinary,123,1,System shall allow uploading new versions of items while maintaining access to old versions.,NFR,FR,True,NFR → FR
+MiniLM,Ordinary,42,1,"The server shall host the Swiggy Clone App, providing system data processing and storage capability.",FR,NFR,True,FR → NFR
+MiniLM,Ordinary,2026,5,System shall ensure that prescriptions are mapped to one and only one chemist or lab based on the patient's pincode.,NFR,FR,True,NFR → FR
+MiniLM,Ordinary,123,1,The system shall display information clearly and accurately.,NFR,FR,True,NFR → FR
+MiniLM,Ordinary,42,2,Developer shall access an API from the website for integration into other applications.,FR,NFR,True,FR → NFR
+MiniLM,Ordinary,42,5,"Restaurant owner account creation prioritizes security by enforcing unique usernames, requiring them to choose a different option if their desired name is unavailable.",NFR,FR,True,NFR → FR
+MiniLM,Ordinary,42,5,Agency user shall have a landing page to navigate to either FABS or DABS pages for easy access to different functionalities.,NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,2026,4,User shall allow the user to reset all options and stored user variables to default settings for maintainability.,NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,2026,5,Interface will be compatible with major web browsers.,FR,NFR,True,FR → NFR
+TF-IDF,Duplicate-aware,123,3,System shall display available seats for summits for user convenience.,NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,42,2,"The Facebook ""like"" interface shall be according to the Facebook Guidelines.",NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,2026,5,The application shall operate in offline or low data mode.,FR,NFR,True,FR → NFR
+TF-IDF,Duplicate-aware,123,1,The system shall support customization of user-provided information.,FR,NFR,True,FR → NFR
+TF-IDF,Duplicate-aware,42,1,System shall provide robust search functionality for retrieving experimental protocols and files.,NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,42,3,The system shall have sufficient hardware resources to support all functionalities of Adobe Illustrator without limitations due to insufficient hardware.,FR,NFR,True,FR → NFR
+TF-IDF,Duplicate-aware,123,4,"Errors will be minimized, and users will be provided with appropriate error messages to guide them through the issue.",NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,42,3,ATM shall be manually restarted by maintenance personnel after an abnormal shutdown.,NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,2026,5,An antivirus has been installed on the system for safety purposes as it is connected via LAN and MAN.,NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,123,3,The system shall maintain audit logs to track user activity and data changes.,NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,123,5,Only teachers shall mark students' attendance; neither admin nor students shall do so.,NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,123,4,"The system shall be able to fully reconstruct the raw, original input data from the processed output.",NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,123,5,"It shall be usable by professionals, the unemployed, and students.",NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,42,4,System shall offer keyboard shortcuts for efficient navigation and operation within Gmail.,FR,NFR,True,FR → NFR
+TF-IDF,Duplicate-aware,123,4,User shall be able to log in to their LeetCode account using their email and password credentials.,NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,2026,2,System shall execute different types of queries for reporting purposes.,FR,NFR,True,FR → NFR
+TF-IDF,Duplicate-aware,2026,1,All data processing functions shall be chainable (outputs pipeable to inputs) and repeatable in the processing pipeline in cases where this makes computational sense. ,NFR,FR,True,NFR → FR
+TF-IDF,Duplicate-aware,2026,3,System shall restore data if a database crash occurs.,NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,42,2,"The administrator shall have the ability to edit a users system access properties.
+",NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,2026,2,"The average number of recycled parts records per day shall be 50,000.",NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,123,2,System shall allow users to reset their passwords through a user-friendly and secure method. It should include verifying identity through security questions or sending verification codes to the registered email or phone number.,NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,42,3,Developer shall prevent duplicate transactions from being published and manage the time gap between validation and publishing decision for data integrity.,NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,42,5,The software shall be designed for the smart card reader-writer terminal and shall not run on a standalone desktop PC.,FR,NFR,True,FR → NFR
+TF-IDF,Ordinary,42,3,"Only the administrator shall have the authority to make changes to the database, including addition, updating, and deletion of data.",NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,2026,2,User shall be able to save a document of similar size within 0.5 seconds.,NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,2026,1,System shall accommodate deposits of arbitrarily large files without size restrictions.,FR,NFR,True,FR → NFR
+TF-IDF,Ordinary,42,3,"Testing of Stock Master shall include traversing all forms, stress testing, and Authorization tests.",NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,2026,4,The icons shall be according to the Android Icon Guidelines.,NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,123,5,The system shall minimize splash screens and only display them if they provide valuable information to the user.,NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,123,5,System shall support delegation of deposition tasks to enable efficient management of research data.,FR,NFR,True,FR → NFR
+TF-IDF,Ordinary,42,1,Developer shall quickly access Broker application data for investigation.,FR,NFR,True,FR → NFR
+TF-IDF,Ordinary,123,2,"System shall be able to respond to critical processes within defined time limits, including patient registration, consultation requests, and prescription lookup.",NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,123,1,The system shall outline the step-by-step process for completing tasks within the system.,FR,NFR,True,FR → NFR
+TF-IDF,Ordinary,42,2,System shall validate existing credit cards for returning customers after each login.,NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,2026,3,System shall generate dedicated pages for each training class.,NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,42,4,"System shall be able to scale to 10,000+ users (patients) concurrently.",NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,42,1,User shall receive more helpful file-level error messages for better troubleshooting.,NFR,FR,True,NFR → FR
+TF-IDF,Ordinary,2026,1,Extensive usage statistics for various categories shall be accessible.,FR,NFR,True,FR → NFR

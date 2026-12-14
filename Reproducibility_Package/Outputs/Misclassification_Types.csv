@@ -1,0 +1,9 @@
+Model,Strategy,Error_Type,Count
+MiniLM,Duplicate-aware,FR → NFR,843
+MiniLM,Duplicate-aware,NFR → FR,1723
+MiniLM,Ordinary,FR → NFR,844
+MiniLM,Ordinary,NFR → FR,1741
+TF-IDF,Duplicate-aware,FR → NFR,593
+TF-IDF,Duplicate-aware,NFR → FR,1707
+TF-IDF,Ordinary,FR → NFR,609
+TF-IDF,Ordinary,NFR → FR,1695
